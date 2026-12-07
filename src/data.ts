@@ -66,6 +66,18 @@ export const navItems: NavItem[] = [
 export const projects: Project[] = [
   {
     number: '01',
+    name: 'ARKEN: Personal Digital Vault',
+    category: 'Personal Digital Vault',
+    description:
+      'Keep your passwords, bank details, IDs, documents, certificates, vehicle info, medical records, notes, software licences and Wi-Fi passwords in one secure place. 📱💻',
+    stack: ['Dart', 'Flutter', 'Data Encryption'],
+    status: 'Featured project',
+    github: 'https://lnkd.in/p/g6wCtNT9',
+    visual: 'mobile',
+    imageUrl: 'https://github.com/DinukaDilshan415/images/blob/main/projects-img/arken.png?raw=true'
+  },
+  {
+    number: '02',
     name: 'Supply Chain Management System',
     category: 'Supply Chain Management System',
     description:
@@ -74,10 +86,10 @@ export const projects: Project[] = [
     status: 'Featured project',
     github: 'https://lnkd.in/p/gGbKXBF4',
     visual: 'shop',
-    imageUrl: 'https://media.licdn.com/dms/image/v2/D562DAQF4VgmYbSO_kQ/profile-treasury-image-shrink_1280_1280/B56aF90y4fKoAY-/0/1793112354694?e=1796407200&v=beta&t=ZA6o93x2iWl55fi8v2oCTdOFJakD-03c14DUYpUWEUY'
+    imageUrl: 'https://github.com/DinukaDilshan415/images/blob/main/projects-img/global.png?raw=true'
   },
   {
-    number: '02',
+    number: '03',
     name: 'GuideMe',
     category: 'Tourism Booking App',
     description:
@@ -86,10 +98,10 @@ export const projects: Project[] = [
     status: 'Featured project',
     github: 'https://lnkd.in/p/gSTpsaqe',
     visual: 'mobile',
-    imageUrl: 'https://media.licdn.com/dms/image/v2/D562DAQFsFFPSs9GUFg/profile-treasury-image-shrink_1920_1920/B56aF5Qp5LG4Ac-/0/1793035771769?e=1796407200&v=beta&t=Nq_w-VcrrPMFcwbJCVJ6I_kDY_8tbLb7eDd5J-zVQlg'
+    imageUrl: 'https://github.com/DinukaDilshan415/images/blob/main/projects-img/guideme.png?raw=true'
   },
   {
-    number: '03',
+    number: '04',
     name: 'EduMart',
     category: 'E-Commerce Platform',
     description:
@@ -98,7 +110,7 @@ export const projects: Project[] = [
     status: 'Featured project',
     github: 'https://lnkd.in/p/g3-xMtbq',
     visual: 'shop',
-    imageUrl: 'https://media.licdn.com/dms/image/v2/D562DAQFilTRlL9dTmw/profile-treasury-image-shrink_1280_1280/B56aF2aYpXJ8AY-/0/1792987990989?e=1796407200&v=beta&t=Ut-OonO1SOyaOBUXu6pQR69xDbdDQiDEXj7yq44DFsM'
+    imageUrl: 'https://github.com/DinukaDilshan415/images/blob/main/projects-img/edumart.png?raw=true'
   }
 ]
 
